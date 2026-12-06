@@ -21,8 +21,8 @@ iframe {
 p {
     margin-top: 1vw;
     margin-bottom: 1vw;
-    margin-left: 14vw;
-    margin-right: 14vw;
+    margin-left: 25vw;
+    margin-right: 25vw;
   }
 
 
@@ -60,7 +60,7 @@ body {
   background-size: 40%;
   color: white;
   font-family: Segoe UI, Trebuchet MS, Verdana;
-  font-size:2vw;
+  font-size:1.5vw;
   text-align: center;
 }
 img {
