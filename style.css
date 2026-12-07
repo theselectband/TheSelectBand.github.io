@@ -6,6 +6,10 @@ body {
     cursor: url("/theselectcursor.png"), url("/theselectcursor.ico"), url("/theselectcursor.gif"), auto
 }
 
+video {
+    cursor: url("/theselectcursor.png"), url("/theselectcursor.ico"), url("/theselectcursor.gif"), auto
+}
+
 footer {
     cursor: url("/theselectcursor.png"), url("/theselectcursor.ico"), url("/theselectcursor.gif"), auto
 }
