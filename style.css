@@ -242,7 +242,7 @@ END GALLERY*/
 
 /* Next & previous buttons */
 .prev, .next {
-  cursor: url("/theselectcursor2.png"), url("/theselectcursor2.ico"), url("/theselectcursor2.gif"), auto
+  cursor: url("/theselectcursor2.png"), url("/theselectcursor2.ico"), url("/theselectcursor2.gif"), auto;
   position: static;
   top: 100;
   width: auto;
